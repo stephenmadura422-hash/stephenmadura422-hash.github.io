@@ -577,27 +577,50 @@ footer {
     }
 }
 
-@media (max-width: 768px) {
-  .services {
-    padding: 30px 20px;
-  }
-
-  .services-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .service-card {
-    width: 100%;
-  }
-
-  nav ul {
+/* HOME buttons - laptop: tapad naay gap / CP: usa ka linya paubos */
+.home-buttons {
+    display: flex;
     flex-wrap: wrap;
-    justify-content: center;
     gap: 15px;
-  }
+}
 
-  nav ul li {
-    margin: 0;
-  }
+@media screen and (max-width: 768px) {
+
+    .home {
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    .home-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .home-buttons .btn {
+        width: 100%;
+    }
+
+    .social-links {
+        margin-top: 20px;
+    }
+
+    .services {
+        padding: 40px 20px;
+    }
+
+    .services-heading {
+        margin-bottom: 30px;
+    }
+
+    .services-heading h1 {
+        font-size: 30px;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
 }
